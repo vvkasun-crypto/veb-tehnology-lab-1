@@ -1,0 +1,77 @@
+ <!DOCTYPE html>
+<html lang="uk">
+
+<head>
+<meta charset="UTF-8">
+<title>Практичні завдання JavaScript</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <nav class="navbar">
+    <div class="logo">
+     JS Help
+     <div class="avtor">
+      <b>Автор </b> <br>
+      Олександр Касюн <br>
+      Лабораторна робота JS 1
+
+
+     </div>
+    </div> 
+    <ul>
+        <li> <a href="task1">Генератор паролю</a>
+        </li>
+        <li><a href="task2">Сума цифр</a></li>
+        <li><a href="task3">Друге найменше число </a></li>
+    </ul>   
+    </nav>
+    <section id="task1"class = task>
+        <h2>Генератор паролю</h2>
+        <p>Ведіть довжину паролю:</p>
+        <input type="number" id="passLength">
+        <button onclick="generatePassword()" > Згенерувати  
+        </button>
+        <p id="passwordResult"></p>
+         
+    </section>
+    <section id="task2" class="task" >
+        <h2>Найбільше число за сумою</h2>
+        <p>Ведіть числа через пробіл:</p>
+        
+        <input type="text" id="numberinput" >
+        <button onclick="findMaxDigitSum()">Знайти</button>
+        <p id="resultNumbers"></p>
+
+    </section>
+    <section id="task3" class="task">
+
+<h2>Друге найменше число</h2>
+
+<p>Введіть числа через пробіл:</p>
+
+<input type="text" id="arrayInput">
+
+<button onclick="secondSmallest()">Знайти</button>
+
+<p id="resultArray"></p>
+
+</section>
+
+</main>
+
+
+
+<footer> <!-- підвал сторінки -->
+
+<p>© 2026 Лабораторна робота Вебтехнології</p>
+
+</footer>
+
+
+<script src="java.js"></script> <!-- підключення JS -->
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+body{
+    font-family: Arial;
+    margin: 0;
+    background: #f4f4f4;
+}
+.navbar{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #222;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+}
+.navbar ul {
+list-style: none;
+display: flex;
+margin-left: auto;
+}
+.navbar li{
+margin: 0 15px;
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+
+}
+.navbar a:hover{
+    color:yellow;
+
+}
+.logo{
+    font-size: 20px;
+    font-weight: bold;
+    position: relative;
+    cursor: pointer;
+}
+.avtor{
+    display: none;
+    position: absolute;
+    top:35px;
+    background: white;
+    color: black;
+    padding: 10px;
+    border-radius: 5px;
+    width: 200px;
+    box-shadow: 0 0 10px gray;
+}
+.logo:hover .avtor{
+    display: block;
+}
+.task{
+    background:white ;
+    margin: 100px 40px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+
+}
+input{
+    padding: 8px;
+    margin: 10px 0;
+    width: 200px;
+}
+button{
+    padding: 8px 15px;
+    background: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background: #555;
+}
